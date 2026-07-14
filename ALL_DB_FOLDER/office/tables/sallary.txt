@@ -1,0 +1,5 @@
+sallary
+10 ec2 created
+10 ec2 created
+10000,created
+800,created
