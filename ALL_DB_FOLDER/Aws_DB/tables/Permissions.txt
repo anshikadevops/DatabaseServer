@@ -1,0 +1,7 @@
+1,Create_Movie,Can create a new movie
+2,Update_Movie,Can update movie details
+3,Delete_Movie,Can delete a movie
+4,View_Movie,Can view movies
+5,Book_Ticket,Can book tickets
+5,Book_Ticket,Can book tickets
+6,Cancel_Ticket,Can cancel booked tickets

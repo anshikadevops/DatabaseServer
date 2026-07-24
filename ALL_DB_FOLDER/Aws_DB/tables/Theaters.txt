@@ -1,0 +1,2 @@
+Spider-Man,10:00 AM,Screen-1,250,Delhi,Hindi,20-07-2026,120
+KGF,02:00 PM,Screen-2,300,Mumbai,Hindi,20-07-2026,95
