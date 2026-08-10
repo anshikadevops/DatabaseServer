@@ -1,2 +1,0 @@
-A,b,c,d,e
-cable,routter,wire,wifi,network

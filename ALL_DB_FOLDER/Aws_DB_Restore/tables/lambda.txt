@@ -1,3 +1,0 @@
-a,b,c,d,e
-server,aws_lambda,python,java
-AWS,Lambda,Python,Serverless

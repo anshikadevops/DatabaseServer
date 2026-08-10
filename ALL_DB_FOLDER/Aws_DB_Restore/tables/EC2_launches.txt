@@ -1,3 +1,0 @@
-A,b,c,d,e
-Cat,dog,sparrow,pizza,coke
-kernal,ram,rom,cpu,computer
