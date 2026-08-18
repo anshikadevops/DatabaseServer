@@ -139,7 +139,7 @@ def delete_database():
     #
     # Example JSON:
     # {
-    #     "database_names": ["school", "college", "restaurant"]
+    #     "database_names": ["school", "college", "restaurant"]=
     # }
     database_names = data["database_names"]
     if not isinstance(database_names, list):
@@ -269,7 +269,7 @@ def search_row():
 
     # Create table file path.
     # Example:
-    # ALL_DB_FOLDER/Aws_DB/tables/EC2_launches.txt
+    # ALL_DB_FOLDER/movies_DB/tables/EC2_launches.txt
     table_path = "ALL_DB_FOLDER/" + database_name + "/tables/" + table_name + ".txt"
 
     # Check whether table exists.
@@ -336,7 +336,7 @@ def delete_table():
 
     # Create database folder path
     # Database folder ka path banao
-    # Example: ALL_DB_FOLDER/Aws_DB
+    # Example: ALL_DB_FOLDER/movies_DB
     database_path = "ALL_DB_FOLDER/" + database_name
 
     # Check if database exists
@@ -348,7 +348,7 @@ def delete_table():
 
     # Create complete table path
     # Table file ka complete path banao
-    # Example: ALL_DB_FOLDER/Aws_DB/tables/Bill.txt
+    # Example: ALL_DB_FOLDER/movies_DB/tables/Bill.txt
     table_path = database_path + "/tables/" + table_name + ".txt"
 
     # Check if table exists
@@ -394,7 +394,7 @@ def backup_database():
     # Create the database folder path.
     # Database folder ka path bana rahe hain.
     # Example:
-    # ALL_DB_FOLDER/Aws_DB
+    # ALL_DB_FOLDER/movies_DB
     database_path = os.path.join("ALL_DB_FOLDER", database_name)
 
     # Check whether the database folder exists.
